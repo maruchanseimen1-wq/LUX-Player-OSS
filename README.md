@@ -6,7 +6,7 @@ It does not contain the LUX Player app's own source code.
 
 ## FFmpeg
 
-LUX Player uses libraries from the [FFmpeg](https://ffmpeg.org/) project under the GNU Lesser General Public License version 2.1 (LGPLv2.1). FFmpeg is linked dynamically as shared libraries (`libavutil.so`, `libavcodec.so`, `libavformat.so`).
+LUX Player uses libraries from the [FFmpeg](https://ffmpeg.org/) project under the GNU Lesser General Public License version 2.1 (LGPLv2.1). FFmpeg is linked dynamically as shared libraries (`libavutil.so`, `libavcodec.so`, `libavformat.so`, and, from version 1.1.0, `libswresample.so`).
 
 For each released app version, the matching source materials are attached to the [Releases](../../releases) of this repository:
 
@@ -27,7 +27,7 @@ LUX Player本体のソースコードは含みません。
 
 ## FFmpeg
 
-LUX Playerは、[FFmpeg](https://ffmpeg.org/)プロジェクトのライブラリを、GNU劣等一般公衆利用許諾書 第2.1版（LGPLv2.1）の条件で使用しています。FFmpegは共有ライブラリ（`libavutil.so`、`libavcodec.so`、`libavformat.so`）として動的にリンクしています。
+LUX Playerは、[FFmpeg](https://ffmpeg.org/)プロジェクトのライブラリを、GNU劣等一般公衆利用許諾書 第2.1版（LGPLv2.1）の条件で使用しています。FFmpegは共有ライブラリ（`libavutil.so`、`libavcodec.so`、`libavformat.so`。1.1.0からは`libswresample.so`も）として動的にリンクしています。
 
 公開したアプリの版ごとに、対応する資材をこのリポジトリの[Releases](../../releases)に添付します。
 
